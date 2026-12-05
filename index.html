@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahak Bisht | Beginner Developer Ecosystem Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --success: #34d399;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #1e1b4b 0%, var(--bg) 45%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(129, 140, 248, 0.12));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1rem;
+    }
+
+    .pill {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+
+    .hero h1 {
+      font-size: 2.4rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.4rem;
+    }
+
+    .hero .subtitle {
+      font-size: 1.1rem;
+      color: #cbd5e1;
+      margin-bottom: 0.35rem;
+    }
+
+    .hero .meta {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 1.4rem;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.15rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      text-decoration: none;
+      opacity: 0.92;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #0f172a;
+    }
+
+    .btn-secondary {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    section h2 {
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+    }
+
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .skill-badge {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: #e2e8f0;
+      padding: 0.4rem 0.9rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .project-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .project-card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 0.5rem;
+      color: var(--accent);
+    }
+
+    .project-card p {
+      font-size: 0.92rem;
+      color: #cbd5e1;
+      margin-bottom: 1rem;
+    }
+
+    .project-card ul {
+      margin: 0 0 1rem 1.15rem;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .contact-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .contact-item {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem 1rem;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 0.2rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="badge-row">
+        <span class="pill">B.Tech CSE · Batch 2026–2030</span>
+        <span class="pill">Roll No: 2601010222</span>
+        <span class="pill">CSE103 Capstone</span>
+      </div>
+      <h1>Mahak Bisht</h1>
+      <p class="subtitle">K.R. Mangalam University — School of Engineering and Technology</p>
+      <p class="meta">Gurugram, Haryana, India &middot; Aspiring Full-Stack Software Developer</p>
+      <div class="cta-group">
+        <a class="btn btn-primary" href="https://github.com/MahakBisht2408/DeveloperPortfolio" target="_blank" rel="noopener">View DeveloperPortfolio on GitHub</a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/mahak-bisht-842229398/" target="_blank" rel="noopener">LinkedIn Profile</a>
+        <a class="btn btn-secondary" href="Portfolio/resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a first-year B.Tech Computer Science and Engineering student at K.R. Mangalam University, Gurugram.
+        I am actively developing practical engineering skills in Python, Linux/macOS shell scripting, Git and GitHub
+        workflows, REST API integration, and front-end web development. My near-term goal is to build strong
+        foundational software engineering habits through hands-on projects and open-source collaboration.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <span class="skill-badge">Python 3</span>
+        <span class="skill-badge">Linux / macOS CLI</span>
+        <span class="skill-badge">Bash Shell Scripting</span>
+        <span class="skill-badge">Git &amp; GitHub</span>
+        <span class="skill-badge">REST APIs &amp; JSON</span>
+        <span class="skill-badge">curl &amp; jq</span>
+        <span class="skill-badge">HTML5 &amp; CSS3</span>
+        <span class="skill-badge">JavaScript (Basics)</span>
+        <span class="skill-badge">Figma (UI/UX)</span>
+        <span class="skill-badge">Markdown Documentation</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div>
+            <h3>DeveloperPortfolio (Capstone)</h3>
+            <p>
+              Complete Beginner Developer Ecosystem Portfolio integrating systems documentation,
+              Bash automation, REST API clients, and career artifacts across CO1–CO4.
+            </p>
+            <ul>
+              <li><strong>Linux/:</strong> System specs, binary conversions &amp; terminal diagnostics</li>
+              <li><strong>ShellScripts/:</strong> <code>sysinfo.sh</code> &amp; <code>backup.sh</code> automation</li>
+              <li><strong>API/:</strong> Python <code>urllib</code> client + <code>curl</code>/<code>jq</code> pipelines</li>
+              <li><strong>Portfolio/:</strong> One-page Resume PDF &amp; Learning Roadmap</li>
+            </ul>
+          </div>
+          <a href="https://github.com/MahakBisht2408/DeveloperPortfolio" target="_blank" rel="noopener">
+            github.com/MahakBisht2408/DeveloperPortfolio &rarr;
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>CSE103 Lab — LAB 3: Git &amp; API Automation</h3>
+            <p>
+              Configured remote Git repositories, token authentication, structured commit histories,
+              and REST API documentation workflows from the terminal.
+            </p>
+            <ul>
+              <li>Remote repository management &amp; branch workflows</li>
+              <li>Markdown API documentation &amp; JSON inspection</li>
+            </ul>
+          </div>
+          <a href="https://github.com/MahakBisht2408/cse103-lab-LAB3" target="_blank" rel="noopener">
+            github.com/MahakBisht2408/cse103-lab-LAB3 &rarr;
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact &amp; Profiles</h2>
+      <div class="contact-list">
+        <div class="contact-item">
+          <span class="contact-label">GitHub</span>
+          <a href="https://github.com/MahakBisht2408" target="_blank" rel="noopener">github.com/MahakBisht2408</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">LinkedIn</span>
+          <a href="https://www.linkedin.com/in/mahak-bisht-842229398/" target="_blank" rel="noopener">linkedin.com/in/mahak-bisht-842229398</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <a href="mailto:mahakbisht307@gmail.com">mahakbisht307@gmail.com</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Mahak Bisht &middot; K.R. Mangalam University &middot; Hosted with GitHub Pages
+    </footer>
+  </div>
+</body>
+</html>
