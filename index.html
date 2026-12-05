@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mahak Bisht | Beginner Developer Ecosystem Portfolio</title>
+  <title>Mahak Bisht — Developer Portfolio</title>
   <style>
     :root {
       --bg: #0b1120;
@@ -14,14 +14,9 @@
       --muted: #94a3b8;
       --accent: #38bdf8;
       --accent-2: #818cf8;
-      --success: #34d399;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
@@ -31,14 +26,8 @@
       min-height: 100vh;
     }
 
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
 
     .container {
       max-width: 960px;
@@ -73,22 +62,22 @@
     }
 
     .hero h1 {
-      font-size: 2.4rem;
+      font-size: 2.35rem;
       font-weight: 800;
       letter-spacing: -0.02em;
-      margin-bottom: 0.4rem;
-    }
-
-    .hero .subtitle {
-      font-size: 1.1rem;
-      color: #cbd5e1;
       margin-bottom: 0.35rem;
     }
 
+    .hero .subtitle {
+      font-size: 1.08rem;
+      color: #cbd5e1;
+      margin-bottom: 0.3rem;
+    }
+
     .hero .meta {
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       color: var(--muted);
-      margin-bottom: 1.4rem;
+      margin-bottom: 1.35rem;
     }
 
     .cta-group {
@@ -106,22 +95,9 @@
       transition: transform 0.15s ease, opacity 0.15s ease;
     }
 
-    .btn:hover {
-      transform: translateY(-1px);
-      text-decoration: none;
-      opacity: 0.92;
-    }
-
-    .btn-primary {
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      color: #0f172a;
-    }
-
-    .btn-secondary {
-      background: var(--surface-alt);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
+    .btn:hover { transform: translateY(-1px); text-decoration: none; opacity: 0.92; }
+    .btn-primary { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #0f172a; }
+    .btn-secondary { background: var(--surface-alt); color: var(--text); border: 1px solid var(--border); }
 
     section {
       background: var(--surface);
@@ -132,7 +108,7 @@
     }
 
     section h2 {
-      font-size: 1.3rem;
+      font-size: 1.28rem;
       margin-bottom: 1rem;
       color: var(--text);
       border-bottom: 1px solid var(--border);
@@ -143,21 +119,37 @@
       display: flex;
       flex-wrap: wrap;
       gap: 0.6rem;
+      margin-bottom: 1.1rem;
     }
 
     .skill-badge {
       background: var(--surface-alt);
       border: 1px solid var(--border);
       color: #e2e8f0;
-      padding: 0.4rem 0.9rem;
+      padding: 0.38rem 0.88rem;
       border-radius: 8px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 500;
     }
 
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.5rem;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      padding: 0.6rem 0.8rem;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+
+    th { color: var(--accent); font-weight: 600; }
+
     .projects-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
       gap: 1.1rem;
     }
 
@@ -171,27 +163,13 @@
       justify-content: space-between;
     }
 
-    .project-card h3 {
-      font-size: 1.08rem;
-      margin-bottom: 0.5rem;
-      color: var(--accent);
-    }
-
-    .project-card p {
-      font-size: 0.92rem;
-      color: #cbd5e1;
-      margin-bottom: 1rem;
-    }
-
-    .project-card ul {
-      margin: 0 0 1rem 1.15rem;
-      font-size: 0.86rem;
-      color: var(--muted);
-    }
+    .project-card h3 { font-size: 1.05rem; margin-bottom: 0.5rem; color: var(--accent); }
+    .project-card p { font-size: 0.9rem; color: #cbd5e1; margin-bottom: 0.8rem; }
+    .project-card ul { margin: 0 0 0.9rem 1.1rem; font-size: 0.85rem; color: var(--muted); }
 
     .contact-list {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 1rem;
     }
 
@@ -204,7 +182,7 @@
 
     .contact-label {
       display: block;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--muted);
@@ -225,13 +203,13 @@
       <div class="badge-row">
         <span class="pill">B.Tech CSE · Batch 2026–2030</span>
         <span class="pill">Roll No: 2601010222</span>
-        <span class="pill">CSE103 Capstone</span>
+        <span class="pill">Track A: Full-Stack Development</span>
       </div>
-      <h1>Mahak Bisht</h1>
+      <h1>Hi, I am Mahak Bisht</h1>
       <p class="subtitle">K.R. Mangalam University — School of Engineering and Technology</p>
-      <p class="meta">Gurugram, Haryana, India &middot; Aspiring Full-Stack Software Developer</p>
+      <p class="meta">Gurugram / New Delhi, India &middot; Aspiring Full-Stack Software Developer &amp; UI/UX Designer</p>
       <div class="cta-group">
-        <a class="btn btn-primary" href="https://github.com/MahakBisht2408/DeveloperPortfolio" target="_blank" rel="noopener">View DeveloperPortfolio on GitHub</a>
+        <a class="btn btn-primary" href="https://github.com/MahakBisht2408/DeveloperPortfolio" target="_blank" rel="noopener">DeveloperPortfolio on GitHub</a>
         <a class="btn btn-secondary" href="https://www.linkedin.com/in/mahak-bisht-842229398/" target="_blank" rel="noopener">LinkedIn Profile</a>
         <a class="btn btn-secondary" href="Portfolio/resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
       </div>
@@ -240,10 +218,12 @@
     <section id="about">
       <h2>About Me</h2>
       <p>
-        I am a first-year B.Tech Computer Science and Engineering student at K.R. Mangalam University, Gurugram.
-        I am actively developing practical engineering skills in Python, Linux/macOS shell scripting, Git and GitHub
-        workflows, REST API integration, and front-end web development. My near-term goal is to build strong
-        foundational software engineering habits through hands-on projects and open-source collaboration.
+        I am a first-year B.Tech Computer Science and Engineering student at K.R. Mangalam University
+        (Roll No: 2601010222) passionate about building clean, user-friendly web applications and intuitive
+        digital experiences. My primary technical interest lies in full-stack software development and UI/UX
+        design, with a focus on creating practical tools like my campus shuttle tracker concept,
+        <strong>Bus Buddy</strong>. My career goal is to become a versatile full-stack software engineer
+        capable of building scalable, real-world web and mobile applications.
       </p>
     </section>
 
@@ -259,8 +239,15 @@
         <span class="skill-badge">HTML5 &amp; CSS3</span>
         <span class="skill-badge">JavaScript (Basics)</span>
         <span class="skill-badge">Figma (UI/UX)</span>
-        <span class="skill-badge">Markdown Documentation</span>
+        <span class="skill-badge">Markdown</span>
       </div>
+      <table>
+        <tr><th>Category</th><th>Technologies</th></tr>
+        <tr><td>Languages</td><td>Python (Beginner), JavaScript (Beginner), HTML5, CSS3, Bash</td></tr>
+        <tr><td>Tools</td><td>Git, GitHub, VS Code, Figma, Linux Terminal, curl, jq, Postman</td></tr>
+        <tr><td>Concepts</td><td>File Systems, Process Management, REST APIs, Markdown, UI/UX Prototyping</td></tr>
+        <tr><td>Platforms</td><td>HackerRank, LeetCode, freeCodeCamp, Netlify, GitHub Pages</td></tr>
+      </table>
     </section>
 
     <section id="projects">
@@ -268,40 +255,80 @@
       <div class="projects-grid">
         <article class="project-card">
           <div>
-            <h3>DeveloperPortfolio (Capstone)</h3>
+            <h3>DeveloperPortfolio (CSE103 Capstone)</h3>
             <p>
-              Complete Beginner Developer Ecosystem Portfolio integrating systems documentation,
-              Bash automation, REST API clients, and career artifacts across CO1–CO4.
+              Beginner Developer Ecosystem Portfolio consolidating Linux system profiling, Bash automation
+              scripts, REST API interaction, career artifacts, and GitHub Pages deployment.
             </p>
             <ul>
-              <li><strong>Linux/:</strong> System specs, binary conversions &amp; terminal diagnostics</li>
-              <li><strong>ShellScripts/:</strong> <code>sysinfo.sh</code> &amp; <code>backup.sh</code> automation</li>
+              <li><strong>Linux/:</strong> System specs, binary conversions &amp; terminal outputs</li>
+              <li><strong>ShellScripts/:</strong> Executable <code>sysinfo.sh</code> &amp; <code>backup.sh</code></li>
               <li><strong>API/:</strong> Python <code>urllib</code> client + <code>curl</code>/<code>jq</code> pipelines</li>
-              <li><strong>Portfolio/:</strong> One-page Resume PDF &amp; Learning Roadmap</li>
+              <li><strong>Portfolio/:</strong> One-page Resume PDF, Learning Roadmap &amp; Progress Tracker</li>
             </ul>
           </div>
           <a href="https://github.com/MahakBisht2408/DeveloperPortfolio" target="_blank" rel="noopener">
-            github.com/MahakBisht2408/DeveloperPortfolio &rarr;
+            View Repository on GitHub &rarr;
           </a>
         </article>
 
         <article class="project-card">
           <div>
-            <h3>CSE103 Lab — LAB 3: Git &amp; API Automation</h3>
+            <h3>CSE103 Lab — LAB 3: Git Collaboration &amp; API</h3>
             <p>
-              Configured remote Git repositories, token authentication, structured commit histories,
-              and REST API documentation workflows from the terminal.
+              Configured remote Git repositories, Personal Access Token authentication, structured
+              changelogs, and REST API lab workflows via terminal.
             </p>
             <ul>
-              <li>Remote repository management &amp; branch workflows</li>
-              <li>Markdown API documentation &amp; JSON inspection</li>
+              <li>Tech Stack: Python, Bash, Git, GitHub, curl, jq, Linux</li>
             </ul>
           </div>
           <a href="https://github.com/MahakBisht2408/cse103-lab-LAB3" target="_blank" rel="noopener">
-            github.com/MahakBisht2408/cse103-lab-LAB3 &rarr;
+            View Repository on GitHub &rarr;
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>Developer Portfolio Index &amp; Bus Buddy Concept</h3>
+            <p>
+              Centralised repository index with a 6-semester roadmap, coding platform tracker, and the
+              <em>Bus Buddy</em> campus shuttle UI/UX prototype in Figma.
+            </p>
+            <ul>
+              <li>Web Assignments: <code>Web-dev-assignment-1</code>, <code>3</code> &amp; <code>4</code> (JS Quiz)</li>
+            </ul>
+          </div>
+          <a href="https://github.com/MahakBisht2408/developer-portfolio" target="_blank" rel="noopener">
+            View Repository on GitHub &rarr;
           </a>
         </article>
       </div>
+    </section>
+
+    <section id="progress">
+      <h2>Coding Platforms &amp; Learning Roadmap</h2>
+      <p style="margin-bottom:0.6rem;">
+        <strong>HackerRank:</strong>
+        <a href="https://www.hackerrank.com/profile/h2601010222" target="_blank" rel="noopener">h2601010222</a>
+        (Python Basic — 4 Accepted: Say Hello, If-Else, Arithmetic Operators, Division)
+      </p>
+      <p style="margin-bottom:0.6rem;">
+        <strong>LeetCode:</strong>
+        <a href="https://leetcode.com/u/mahakbisht2408/" target="_blank" rel="noopener">mahakbisht2408</a>
+        (2 Easy solved: Two Sum, Palindrome Number)
+      </p>
+      <p style="margin-bottom:0.6rem;">
+        <strong>freeCodeCamp:</strong>
+        <a href="https://www.freecodecamp.org/fcc-0edecfeb-b011-4b42-9991-c823f6397d44" target="_blank" rel="noopener">Responsive Web Design</a>
+        (25+ steps completed)
+      </p>
+      <p>
+        <strong>6-Semester Plan:</strong>
+        <a href="Portfolio/learning_roadmap.md">View Personalised Learning Roadmap</a>
+        &middot;
+        <a href="Portfolio/PROGRESS.md">View Progress Tracker</a>
+      </p>
     </section>
 
     <section id="contact">
@@ -316,14 +343,18 @@
           <a href="https://www.linkedin.com/in/mahak-bisht-842229398/" target="_blank" rel="noopener">linkedin.com/in/mahak-bisht-842229398</a>
         </div>
         <div class="contact-item">
-          <span class="contact-label">Email</span>
+          <span class="contact-label">University Email</span>
+          <a href="mailto:2601010222@krmu.edu.in">2601010222@krmu.edu.in</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Personal Email</span>
           <a href="mailto:mahakbisht307@gmail.com">mahakbisht307@gmail.com</a>
         </div>
       </div>
     </section>
 
     <footer>
-      &copy; 2026 Mahak Bisht &middot; K.R. Mangalam University &middot; Hosted with GitHub Pages
+      Built with HTML5 &amp; CSS3 &middot; Hosted on GitHub Pages &middot; Mahak Bisht (2601010222) &middot; December 2026
     </footer>
   </div>
 </body>

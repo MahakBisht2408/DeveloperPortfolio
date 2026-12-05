@@ -30,10 +30,11 @@ DeveloperPortfolio/
 │   ├── response.json
 │   ├── api_output.txt
 │   └── api_summary.md
-├── Portfolio/                  # Q4 (CO4): Technical resume, roadmap & LinkedIn profile capture
+├── Portfolio/                  # Q4 (CO4): Technical resume, roadmap, progress tracker & LinkedIn
 │   ├── resume.pdf
 │   ├── resume.md
 │   ├── learning_roadmap.md
+│   ├── PROGRESS.md
 │   └── linkedin_profile.png
 ├── Screenshots/                # Supporting screenshots for all sections (CO1–CO4)
 │   ├── q1_linux_terminal.png
@@ -68,8 +69,9 @@ DeveloperPortfolio/
 - [`API/api_summary.md`](API/api_summary.md): Explanation of REST APIs, observed HTTP `200` and `404` status codes, and `jq` filter breakdown.
 
 ### Question 4 — Developer Portfolio & Career Roadmap (`Portfolio/` & `index.html`, CO4)
-- [`Portfolio/resume.pdf`](Portfolio/resume.pdf): One-page technical resume PDF with clickable GitHub and LinkedIn links, education, skills, and projects.
-- [`Portfolio/learning_roadmap.md`](Portfolio/learning_roadmap.md): Semester-wise roadmap covering Semester 1 foundations, Semester 2 core CS/SQL/JS, Semester 3+ Full-Stack & UI/UX track, and target certification.
+- [`Portfolio/resume.pdf`](Portfolio/resume.pdf): One-page technical resume PDF integrating `my_resume_v1.pdf` (`cse103-lab-LAB3`, `Web-dev-assignment-1/3/4`) alongside `DeveloperPortfolio`, GitHub, and LinkedIn links.
+- [`Portfolio/learning_roadmap.md`](Portfolio/learning_roadmap.md): Personalised 6-semester roadmap (Semesters 1–6, Track A: Software / Full-Stack Development, and the *Bus Buddy* Figma campus shuttle project).
+- [`Portfolio/PROGRESS.md`](Portfolio/PROGRESS.md): Coding platform tracker linking HackerRank (`h2601010222`), LeetCode (`mahakbisht2408`), and freeCodeCamp (`Responsive Web Design`).
 - [`index.html`](index.html): Responsive portfolio website deployed via GitHub Pages at [https://mahakbisht2408.github.io/DeveloperPortfolio](https://mahakbisht2408.github.io/DeveloperPortfolio).
 
 ---

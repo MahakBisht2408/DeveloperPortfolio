@@ -1,66 +1,84 @@
-# Personalised Learning Roadmap — B.Tech CSE (2026–2030)
-
-**Student Name:** Mahak Bisht  
-**Roll Number:** 2601010222  
-**University:** K.R. Mangalam University (School of Engineering and Technology)  
-**GitHub:** [https://github.com/MahakBisht2408](https://github.com/MahakBisht2408)  
-**LinkedIn:** [https://www.linkedin.com/in/mahak-bisht-842229398/](https://www.linkedin.com/in/mahak-bisht-842229398/)  
+# K.R. MANGALAM UNIVERSITY | B.Tech CSE | LEARNING ROADMAP
+**Student:** Mahak Bisht (Roll No: 2601010222)  
+**School of Engineering and Technology | Batch 2026–2030**  
+**GitHub:** [https://github.com/MahakBisht2408](https://github.com/MahakBisht2408) | **LinkedIn:** [https://www.linkedin.com/in/mahak-bisht-842229398/](https://www.linkedin.com/in/mahak-bisht-842229398/)
 
 ---
 
-## Overview
-
-This structured roadmap outlines my technical progression from first-year Computer Science fundamentals through full-stack software engineering, UI/UX design, and production DevOps practices.
-
-| Phase | Timeline | Core Focus Areas | Key Milestone |
-| :--- | :--- | :--- | :--- |
-| **Semester 1** | Aug – Dec 2026 | Linux/macOS CLI, Bash, Git/GitHub, REST APIs, Python, HTML/CSS | `DeveloperPortfolio` Capstone & GitHub Pages Site |
-| **Semester 2** | Jan – May 2027 | Data Structures & Algorithms, SQL Databases, JavaScript, Python OOP | Full-Stack Mini-Project + API Certification |
-| **Semester 3+** | Aug 2027 – 2030 | Full-Stack Web Engineering + UI/UX (Figma) + Cloud/DevOps | Production Web Apps, Internships & Open Source |
-
----
-
-## Semester 1 (Current — Aug to Dec 2026): Developer Foundations
-
-- **Skills Learned:**
-  - Binary number representation (decimal-to-binary division and positional weight conversions) and hardware architecture inspection.
-  - Unix/Linux & macOS terminal navigation, permissions (`chmod +x`), process inspection (`ps`), and filesystem diagnostics (`df -h`, `vm_stat`).
-  - Bash shell scripting (`sysinfo.sh`, `backup.sh`) with argument validation, `awk`, `tar` compression, and automated logging.
-  - Version control with Git and GitHub using Conventional Commits (`feat:`, `docs:`, `chore:`, `data:`).
-  - REST API consumption and JSON parsing via `curl`, `jq`, and Python `urllib.request`.
-  - Technical Markdown documentation, semantic HTML5/CSS3, and Figma layout fundamentals.
-- **Tools Used:** macOS Terminal (`zsh`/`bash`), `git`, `curl`, `jq`, Python 3, VS Code, GitHub, GitHub Pages, Figma.
-- **Milestone Achieved:** Completed and published the **Beginner Developer Ecosystem Portfolio (`DeveloperPortfolio`)** capstone repository and live portfolio website.
+## Step 1: Starting Skill Assessment & Chosen Track
+- **Python:** 2 (Beginner)
+- **Linux / Bash:** 2 (Beginner)
+- **Git / GitHub:** 2 (Beginner)
+- **DSA:** 1 (No knowledge)
+- **Databases:** 1 (No knowledge)
+- **Web Dev (HTML/CSS):** 2 (Beginner)
+- **Chosen Specialisation Track (Semester 5+):** **Track A — Software / Full-Stack Development (Web + Backend + App)**
 
 ---
 
-## Semester 2 (Jan to May 2027): Core CS & Interactive Web Development
+## Current Semester Monthly Targets (December 2026)
+1. **Coding Platforms:** Complete 10 HackerRank Python problems, solve 5 LeetCode Easy problems, and finish 35 steps on freeCodeCamp Responsive Web Design.
+2. **GitHub Portfolio:** Complete and deploy the `DeveloperPortfolio` capstone repository and live GitHub Pages site alongside `PROGRESS.md` and `LEARNING_ROADMAP.md`.
+3. **Academic & UI/UX:** Complete CSE103 Lab evaluations and finalize the interactive *Bus Buddy* campus shuttle UI/UX prototype in Figma.
 
-- **Data Structures & Algorithms (DSA):** Arrays, linked lists, stacks, queues, trees, recursion, searching/sorting algorithms, and time/space complexity analysis in Python.
-- **Databases & SQL:** Relational schema design, normalization, CRUD queries, joins, and indexing with SQLite and PostgreSQL.
-- **Web Basics & JavaScript:** Modern ES6+ JavaScript, DOM manipulation, asynchronous `fetch()` API calls, responsive CSS Grid/Flexbox, and accessibility.
-- **Object-Oriented Python:** Classes, inheritance, error handling, unit testing (`pytest`), and modular package structure.
-- **Milestone Target:** Build a database-backed web application with a clean REST API and deploy it publicly.
-
----
-
-## Semester 3 Onwards (2027–2030): Chosen Specialisation Track
-
-### Primary Track: Full-Stack Web Development & UI/UX Engineering (with DevOps Foundations)
-
-1. **Frontend Engineering & UI/UX (Semesters 3–4):**
-   - Component-driven UI development with React / Next.js and Tailwind CSS.
-   - Design-to-code workflows using Figma components, design tokens, and usability testing.
-2. **Backend & API Engineering (Semesters 4–5):**
-   - Building scalable RESTful services with Python (FastAPI) or Node.js (Express), authentication (JWT/OAuth), and database ORMs.
-3. **Cloud, Containers & DevOps (Semesters 5–6):**
-   - Containerizing apps with Docker, writing CI/CD test/deploy workflows with GitHub Actions, and hosting on cloud platforms.
-4. **Industry Readiness & Open Source (Semesters 6–8):**
-   - Contributing to open-source repositories, completing summer software engineering internships, and building an engineering capstone product.
+## Personal Project Idea & Mentorship
+- **Personal Project Excited About:** **Bus Buddy** — A live campus shuttle and route tracking web/mobile app for K.R. Mangalam University students with real-time arrival alerts and route schedules (currently prototyping UI/UX in Figma, to be built with HTML/CSS/JS and React).
+- **Mentor to Approach:** CSE103 Lab Faculty Instructor & 3rd-Year B.Tech CSE Senior / GDG KRMU Tech Lead (for guidance on full-stack development and hackathon prep).
 
 ---
 
-## Planned Certification (Before End of Semester 2)
+## SEMESTER 1 (Current) — FOUNDATIONS
+- **University Subjects:** Programming for Problem Solving (Python & C basics), Engineering Physics, Engineering Mathematics-I, CSE103 Linux & Git Lab, UI/UX Design Fundamentals
+- **Core Skills:** Python basics, Linux/macOS terminal, Bash shell scripting, Git/GitHub, REST APIs (`curl`, `jq`, Python `urllib`), binary number systems, HTML/CSS fundamentals
+- **Projects (Capstone Milestone):** `DeveloperPortfolio` Capstone Repository & GitHub Pages Site ([github.com/MahakBisht2408/DeveloperPortfolio](https://github.com/MahakBisht2408/DeveloperPortfolio)), `cse103-lab-LAB3`, `developer-portfolio`, *Bus Buddy* Figma UI/UX Prototype
+- **Certifications:** HackerRank Python (Basic) — attempt before Semester 2 begins
+- **Platforms:** HackerRank (30+ problems), LeetCode (2+ solved), freeCodeCamp Responsive Web Design LABs
+- **Weekly Habit:** 2–3 hours of self-study beyond scheduled lab hours
 
-- **Primary Target Certification:** **Postman API Fundamentals Student Expert** (hands-on mastery of REST requests, query/path parameters, status codes, authorization, and API scripting—directly building on CO3).
-- **Target Completion Date:** April 2027 (prior to Semester 2 finals).
+## SEMESTER 2 — CORE COMPUTER SCIENCE
+- **University Subjects:** Data Structures & Algorithms, Object-Oriented Programming, Engineering Mathematics-II, Digital Electronics
+- **Core Skills:** Data Structures (arrays, linked lists, stacks, queues, trees)
+- **Languages:** Python OOP (classes, inheritance, file I/O), C++ basics
+- **Projects:** DSA Implementation Repository — code at least 5 data structures from scratch with README
+- **Certifications:** HackerRank Python (Basic) / NPTEL *Introduction to Programming in Python* (before end of Semester 2)
+- **Platforms:** LeetCode Easy (50 problems target), GeeksforGeeks DSA track
+
+## SEMESTER 3 — INTERMEDIATE
+- **University Subjects:** Database Management Systems (DBMS), Computer Networks, Operating Systems, Discrete Mathematics
+- **Core Skills:** Databases (MySQL, SQL joins, indexes), Web basics (HTML + CSS + JavaScript)
+- **Projects:** Student Record Management System (Python + MySQL)
+- **Certifications:** Google IT Support Certificate (Coursera — free to audit)
+- **Platforms:** HackerRank SQL track, freeCodeCamp Responsive Web Design certification
+
+## SEMESTER 4 — INTERMEDIATE-ADVANCED
+- **University Subjects:** Design & Analysis of Algorithms (DAA), Software Engineering, Web Technologies
+- **Core Skills:** Web framework (Flask or Django), REST API development
+- **Projects:** Full-stack mini-project — *Bus Buddy* Live Campus Shuttle Tracker (Flask/Node + SQLite + HTML/CSS/JS)
+- **Certifications:** AWS Cloud Practitioner Essentials (free on AWS Skill Builder)
+- **Platforms:** LeetCode Medium (30 problems target), HackerRank Problem Solving
+
+## SEMESTER 5 — SPECIALISATION (Track A: Software / Full-Stack Development)
+- **University Subjects:** Full-Stack Web Engineering, Cloud Computing, Compiler Design / Electives
+- **Core Skills (Track A):** React.js, Node.js, MongoDB, Docker basics, REST + GraphQL APIs
+- **Projects:** 2 Track A full-stack specialisation projects with live demo and full documentation
+- **Internship:** Target a 2-month summer software/web development internship (start applying and networking in Semester 4)
+- **Certifications:** Meta Front-End Developer Certificate (Coursera)
+
+## SEMESTER 6 — INDUSTRY READY
+- **University Subjects:** Major Capstone Project, Distributed Systems / Open Electives
+- **Capstone:** Major team project (3–4 members) with industry or faculty mentor
+- **Resume:** 2-page version featuring 3+ full-stack projects, 1 internship, and key certifications
+- **Portfolio:** GitHub with 5+ pinned repos | LinkedIn with 300+ connections
+- **Placement:** Campus drives begin — target software/full-stack engineering roles
+- **DSA:** LeetCode 100+ problems (Easy + Medium mix), mock interviews
+- **Goal:** Placement offer or confirmed off-campus opportunity before graduation
+
+---
+
+## KEY MILESTONES TIMELINE
+- **End of Sem 1:** GitHub profile & `DeveloperPortfolio` capstone live, HackerRank Python Basic cert, `developer-portfolio` index
+- **End of Sem 2:** 50 LeetCode Easy solved, 1 DSA project, Python OOP confident
+- **End of Sem 3:** Full web presence, SQL cert, 1 database project
+- **End of Sem 4:** First internship application sent, AWS cert, 1 full-stack project (*Bus Buddy*)
+- **End of Sem 5:** Internship complete, 2 Track A specialisation projects, portfolio polished
+- **End of Sem 6:** Placement secured or strong offers in hand
