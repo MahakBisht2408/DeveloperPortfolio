@@ -1,5 +1,5 @@
 ========================================================================
-SYSTEM INFORMATION REPORT | Mahak Bisht | Roll No: 2601010222 | 2026-12-05 15:43:46 IST
+SYSTEM INFORMATION REPORT | Mahak Bisht | Roll No: 2601010222 | 2026-12-05 19:07:25 IST
 ========================================================================
 
 [1] CPU Information
@@ -8,14 +8,14 @@ SYSTEM INFORMATION REPORT | Mahak Bisht | Roll No: 2601010222 | 2026-12-05 15:43
 
 [2] Memory Usage
   Total RAM : 16.00 GiB
-  Used RAM  : 9.20 GiB (active + wired + compressed)
-  Free/Reclaimable : 6.80 GiB
+  Used RAM  : 10.81 GiB (active + wired + compressed)
+  Free/Reclaimable : 5.19 GiB
 
 [3] Top 3 Processes by CPU Usage
   PID      %CPU    %MEM    COMMAND
-  3644     40.9    1.9     /Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper (Renderer).app/Contents/MacOS/Antigravity Helper (Renderer)
-  3615     29.4    0.8     /Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper.app/Contents/MacOS/Antigravity Helper
-  163      28.0    1.1     /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  163      37.9    0.7     /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  3615     26.7    0.7     /Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper.app/Contents/MacOS/Antigravity Helper
+  3644     18.9    2.7     /Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper (Renderer).app/Contents/MacOS/Antigravity Helper (Renderer)
 
 ========================================================================
 Report generated successfully.
