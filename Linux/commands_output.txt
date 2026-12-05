@@ -1,0 +1,208 @@
+=== DeveloperPortfolio Q1 System & Terminal Outputs ===
+Captured on: 2026-12-05 15:42:52
+Student: Mahak Bisht | Roll No: 2601010222 | K.R. Mangalam University
+
+============================================================
+$ uname -a
+============================================================
+Darwin Mahaks-MacBook-Air.local 24.6.0 Darwin Kernel Version 24.6.0: Mon Jul 14 11:30:40 PDT 2025; root:xnu-11417.140.69~1/RELEASE_ARM64_T8132 arm64
+
+============================================================
+$ sw_vers
+============================================================
+ProductName:		macOS
+ProductVersion:		15.6
+BuildVersion:		24G84
+
+============================================================
+$ whoami
+============================================================
+mahakbisht
+
+============================================================
+$ pwd (inside DeveloperPortfolio)
+============================================================
+/Users/mahakbisht/.gemini/antigravity/scratch/DeveloperPortfolio
+
+============================================================
+$ ls -la ~
+============================================================
+total 184
+-rw-r--r--@   1 mahakbisht  staff    215 Sep  9 09:28 #WAP to accept rate and quantity from th.py
+drwxr-x---+  41 mahakbisht  staff   1312 Dec  5 15:16 .
+drwxr-xr-x    5 root        admin    160 Feb 23  2026 ..
+-r--------    1 mahakbisht  staff      7 Feb 23  2026 .CFUserTextEncoding
+-rw-r--r--@   1 mahakbisht  staff  14340 Nov 19 13:13 .DS_Store
+drwx------+  96 mahakbisht  staff   3072 Dec  4 14:12 .Trash
+drwx------@   7 mahakbisht  staff    224 Nov 16 21:21 .copilot
+drwxr-xr-x@   5 mahakbisht  staff    160 Dec  5 15:23 .gemini
+-rw-r--r--    1 mahakbisht  staff     89 Nov 14 22:29 .gitconfig
+-rw-------    1 mahakbisht  staff     20 Nov 17 15:47 .lesshst
+drwxr-xr-x@   3 mahakbisht  staff     96 Nov 28 15:57 .matplotlib
+drwxr-xr-x@   6 mahakbisht  staff    192 Sep 15 23:19 .vscode
+drwxr-xr-x@   3 mahakbisht  staff     96 Sep  2 23:33 .vscode-shared
+-rw-r--r--    1 mahakbisht  staff     47 Sep 20 23:48 .zprofile
+-rw-r--r--    1 mahakbisht  staff     46 Sep 20 23:48 .zprofileecho
+-rw-------    1 mahakbisht  staff  22045 Dec  5 15:16 .zsh_history
+drwx------   27 mahakbisht  staff    864 Dec  5 15:16 .zsh_sessions
+-rw-r--r--@   1 mahakbisht  staff    865 Sep 10 09:58 1.html
+-rw-r--r--@   1 mahakbisht  staff    579 Sep 10 10:42 2.html
+-rw-r--r--@   1 mahakbisht  staff   1676 Sep 10 12:50 3.html
+-rw-r--r--@   1 mahakbisht  staff    259 Sep 15 23:27 4.html
+-rw-r--r--@   1 mahakbisht  staff    267 Sep 16 00:07 5.html
+drwxrwxrwx    3 mahakbisht  staff     96 Nov 10 17:32 DaVinci Resolve Media
+drwx------+  60 mahakbisht  staff   1920 Dec  4 23:41 Desktop
+drwx------+  18 mahakbisht  staff    576 Dec  5 15:14 Documents
+drwx------+ 102 mahakbisht  staff   3264 Dec  4 23:33 Downloads
+drwxr-xr-x    4 mahakbisht  staff    128 Sep  9 09:45 HTML
+drwx------@  88 mahakbisht  staff   2816 Nov 28 15:21 Library
+drwx------    8 mahakbisht  staff    256 Jul 15 23:49 Movies
+drwx------+   4 mahakbisht  staff    128 Feb 25  2026 Music
+drwx------+   5 mahakbisht  staff    160 Feb 24  2026 Pictures
+drwxr-xr-x+   4 mahakbisht  staff    128 Feb 23  2026 Public
+drwxr-xr-x    6 mahakbisht  staff    192 Nov 17 13:33 Web dev assignment 3
+drwxr-xr-x    3 mahakbisht  staff     96 Nov 14 22:30 cse103_lab
+drwxr-xr-x    7 mahakbisht  staff    224 Dec  4 22:50 developer-portfolio
+-rw-r--r--@   1 mahakbisht  staff      0 Sep 10 10:30 html.3
+-rw-r--r--@   1 mahakbisht  staff      0 Sep  2 23:39 idk
+drwxr-xr-x    2 mahakbisht  staff     64 Oct 27 13:42 images
+-rw-r--r--@   1 mahakbisht  staff    267 Sep 16 00:18 index.html
+-rw-r--r--@   1 mahakbisht  staff    302 Sep  9 09:43 python.py
+drwxr-xr-x    8 mahakbisht  staff    256 Oct 27 16:59 web assignment 2
+
+============================================================
+$ ps aux | head -10
+============================================================
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+mahakbisht        3615  33.5  0.8 461657520 141104   ??  S    11:41PM   9:02.52 /Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper.app/Contents/MacOS/Antigravity Helper --type=gpu-process --user-data-dir=/Users/mahakbisht/Library/Application Support/Antigravity --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,14701336240388434078,14159794941461814031,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,FedCm,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,11741564818640893268,14627245839250873804,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=32
+_windowserver      163  29.1  1.1 413676032 188608   ??  Ss   Fri12PM  53:41.31 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+mahakbisht        3644  27.0  1.9 1924002128 322832   ??  S    11:41PM   6:34.69 /Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper (Renderer).app/Contents/MacOS/Antigravity Helper (Renderer) --type=renderer --user-data-dir=/Users/mahakbisht/Library/Application Support/Antigravity --standard-schemes=plugin,agy-favicon,agy-browser-stream,agy-mcp-app --secure-schemes=plugin,agy-favicon,agy-browser-stream,agy-mcp-app --cors-schemes=plugin --fetch-schemes=plugin --service-worker-schemes=plugin --code-cache-schemes=plugin --app-path=/Applications/Antigravity.app/Contents/Resources/app.asar --enable-sandbox --disable-blink-features=AutomationControlled --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=7 --launch-time-ticks=28901176982 --shared-files --field-trial-handle=1718379636,r,14701336240388434078,14159794941461814031,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,FedCm,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,11741564818640893268,14627245839250873804,4 --trace-process-track-uuid=3190708992871164437 --agy-mcp-app-views=1 --seatbelt-client=70
+mahakbisht        3626   6.3  2.1 413428624 356736   ??  S    11:41PM   0:11.67 /Applications/Antigravity.app/Contents/Resources/bin/language_server --standalone --override_ide_name antigravity --subclient_type hub --override_ide_version 2.38.0 --override_user_agent_name antigravity --https_server_port 0 --app_data_dir antigravity --api_server_url https://generativelanguage.googleapis.com --cloud_code_endpoint https://daily-cloudcode-pa.googleapis.com --enable_sidecars --host_bridge_url=http://127.0.0.1:49428 --read_host_bridge_token_from_stdin
+mahakbisht        4240   5.3  5.5 1924231648 916416   ??  S     3:28PM   0:56.88 /Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper (Renderer).app/Contents/MacOS/Antigravity Helper (Renderer) --type=renderer --user-data-dir=/Users/mahakbisht/Library/Application Support/Antigravity --standard-schemes=plugin,agy-favicon,agy-browser-stream,agy-mcp-app --secure-schemes=plugin,agy-favicon,agy-browser-stream,agy-mcp-app --cors-schemes=plugin --fetch-schemes=plugin --service-worker-schemes=plugin --code-cache-schemes=plugin --app-path=/Applications/Antigravity.app/Contents/Resources/app.asar --enable-sandbox --disable-blink-features=AutomationControlled --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=37 --launch-time-ticks=32716248632 --shared-files --field-trial-handle=1718379636,r,14701336240388434078,14159794941461814031,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,FedCm,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,11741564818640893268,14627245839250873804,4 --trace-process-track-uuid=3190709020982419907 --seatbelt-client=114
+_driverkit         277   0.2  0.2 426921088  40960   ??  Ss   Fri12PM   3:37.82 /System/Library/DriverExtensions/com.apple.DriverKit-AppleBCMWLAN.dext/com.apple.DriverKit-AppleBCMWLAN com.apple.bcmwlan 0x100000adf com.apple.DriverKit-AppleBCMWLAN
+mahakbisht        3617   0.1  0.5 460897168  76800   ??  S    11:41PM   0:05.55 /Applications/Antigravity.app/Contents/Frameworks/Antigravity Helper.app/Contents/MacOS/Antigravity Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/mahakbisht/Library/Application Support/Antigravity --standard-schemes=plugin,agy-favicon,agy-browser-stream,agy-mcp-app --secure-schemes=plugin,agy-favicon,agy-browser-stream,agy-mcp-app --cors-schemes=plugin --fetch-schemes=plugin --service-worker-schemes=plugin --code-cache-schemes=plugin --shared-files --field-trial-handle=1718379636,r,14701336240388434078,14159794941461814031,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,FedCm,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,11741564818640893268,14627245839250873804,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=32
+mahakbisht        3592   0.1  1.5 1924496544 249600   ??  S    11:41PM   0:40.95 /Applications/Antigravity.app/Contents/MacOS/Antigravity
+root               156   0.1  0.1 426967616  15232   ??  Ss   Fri12PM   1:12.91 /usr/libexec/corebrightnessd --launchd
+
+============================================================
+$ df -h
+============================================================
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   228Gi    19Gi   134Gi    13%    426k  1.4G    0%   /
+devfs            204Ki   204Ki     0Bi   100%     704     0  100%   /dev
+/dev/disk3s6     228Gi    20Ki   134Gi     1%       0  1.4G    0%   /System/Volumes/VM
+/dev/disk3s2     228Gi    15Gi   134Gi    10%     481  1.4G    0%   /System/Volumes/Preboot
+/dev/disk3s4     228Gi   1.1Gi   134Gi     1%     305  1.4G    0%   /System/Volumes/Update
+/dev/disk1s2     500Mi   6.0Mi   482Mi     2%       1  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1     500Mi   5.8Mi   482Mi     2%      45  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     500Mi   1.4Mi   482Mi     1%      94  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s5     228Gi    57Gi   134Gi    30%    642k  1.4G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk5s1     582Mi   519Mi    60Mi    90%    1.0k  615k    0%   /Volumes/Antigravity
+/dev/disk2s1     5.0Gi   2.2Gi   2.8Gi    45%      69   29M    0%   /System/Volumes/Update/SFR/mnt1
+/dev/disk3s1     228Gi    19Gi   134Gi    13%    487k  1.4G    0%   /System/Volumes/Update/mnt1
+
+============================================================
+$ Memory Info (sysctl + vm_stat; macOS equivalent of free -h)
+============================================================
+17179869184
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                               18359.
+Pages active:                            391198.
+Pages inactive:                          387117.
+Pages speculative:                         3088.
+Pages throttled:                              0.
+Pages wired down:                        126659.
+Pages purgeable:                          25969.
+"Translation faults":                  52174024.
+Pages copy-on-write:                    1333158.
+Pages zero filled:                     31305119.
+Pages reactivated:                      4956293.
+Pages purged:                           5020581.
+File-backed pages:                       290851.
+Anonymous pages:                         490552.
+Pages stored in compressor:              284445.
+Pages occupied by compressor:             82705.
+Decompressions:                         6537429.
+Compressions:                           9278669.
+Pageins:                                1509961.
+Pageouts:                                 26255.
+Swapins:                                      0.
+Swapouts:                                     0.
+
+============================================================
+$ CPU Info (sysctl; macOS equivalent of lscpu)
+============================================================
+Apple M4
+hw.ncpu: 10
+hw.physicalcpu: 10
+hw.logicalcpu: 10
+
+============================================================
+$ Storage Info (diskutil info /; macOS equivalent of lsblk)
+============================================================
+   Device Identifier:         disk3s1s1
+   Device Node:               /dev/disk3s1s1
+   Whole:                     No
+   Part of Whole:             disk3
+
+   Volume Name:               Macintosh HD
+   Mounted:                   Yes
+   Mount Point:               /
+
+   Partition Type:            41504653-0000-11AA-AA11-00306543ECAC
+   File System Personality:   APFS
+   Type (Bundle):             apfs
+   Name (User Visible):       APFS
+   Owners:                    Enabled
+
+   OS Can Be Installed:       No
+   Booter Disk:               disk3s2
+   Recovery Disk:             disk3s3
+   Media Type:                Generic
+   Protocol:                  Apple Fabric
+   SMART Status:              Verified
+   Volume UUID:               4C680427-A4F7-4630-A038-DD7A9C754CF5
+   Disk / Partition UUID:     4C680427-A4F7-4630-A038-DD7A9C754CF5
+
+   Disk Size:                 245.1 GB (245107195904 Bytes) (exactly 478724992 512-Byte-Units)
+   Device Block Size:         4096 Bytes
+
+   Volume Used Space:         20.3 GB (20297289728 Bytes) (exactly 39643144 512-Byte-Units)
+   Container Total Space:     245.1 GB (245107195904 Bytes) (exactly 478724992 512-Byte-Units)
+   Container Free Space:      144.1 GB (144061661184 Bytes) (exactly 281370432 512-Byte-Units)
+   Allocation Block Size:     4096 Bytes
+
+   Media OS Use Only:         No
+   Media Read-Only:           Yes
+   Volume Read-Only:          Yes (read-only mount flag set)
+
+   Device Location:           Internal
+   Removable Media:           Fixed
+
+   Solid State:               Yes
+   Hardware AES Support:      Yes
+
+   This disk is an APFS Volume Snapshot.  APFS Information:
+   APFS Snapshot Name:        com.apple.os.update-8580EF41777A373CFDD2481F6D7C5DABE2C62A48B3932EF124CDE166CC64CFD9
+   APFS Snapshot UUID:        4C680427-A4F7-4630-A038-DD7A9C754CF5
+   APFS Container:            disk3
+   APFS Physical Store:       disk0s2
+   Fusion Drive:              No
+   APFS Volume Group:         A117B86A-1AE1-477F-B32C-34933A723E19
+   EFI Driver In macOS:       2332140013000000
+   Encrypted:                 No
+   FileVault:                 No
+   Sealed:                    Broken
+   Locked:                    No
+
+   APFS Snapshots are defined upon this APFS Volume.  Snapshot list:
+   Snapshot UUID:             4C680427-A4F7-4630-A038-DD7A9C754CF5
+   Name:                      com.apple.os.update-8580EF41777A373CFDD2481F6D7C5DABE2C62A48B3932EF124CDE166CC64CFD9
+   XID:                       58
+   Snapshot UUID:             4EEA533F-15D3-4C17-9311-677E0C84BB9D
+   Name:                      com.apple.os.update-DAD9E29D6132CB339118EA48912C665B3B37D57725D3596F846EB85358505E76D8827C21F1452628A961544B2831D9E4
+   XID:                       494344
+   Snapshot UUID:             EC237114-571F-4649-8B29-E12882E2BE92
+   Name:                      com.apple.os.update-MSUPrepareUpdate
+   XID:                       494352
