@@ -1,46 +1,45 @@
-# REST API & `jq` Interaction Summary
+# REST API Summary & Analysis (Q3 — CO3)
 
-**Student Name:** Mahak Bisht  
-**Roll Number:** 2601010222  
-**Course:** CS Fundamentals & Career Pathways Lab (CSE103) — CO3  
+## What Is a REST API?
+A **REST (Representational State Transfer) API** is a standardized web architectural interface that enables client applications to communicate with servers over **HTTP/HTTPS** using stateless requests (`GET`, `POST`, `PUT`, `DELETE`) and lightweight structured payloads such as **JSON**. Each resource is addressed via a uniform URL endpoint and returns both a payload and an HTTP status code indicating the outcome.
 
----
+## Live Endpoint Verification & HTTP Status Codes
+Verified against live endpoints using `curl` and `API/fetch_api.py`:
 
-## 1. What is a REST API?
+| Endpoint | HTTP Method | Status Code | Meaning & Verified Outcome |
+|---|---|---|---|
+| `https://api.github.com/users/MahakBisht2408` | `GET` | `200 OK` | Successfully retrieved Mahak Bisht's GitHub profile JSON (`API/github_profile.json`) |
+| `https://jsonplaceholder.typicode.com/posts` | `GET` | `200 OK` | Successfully retrieved 100 sample post objects (`API/sample_posts.json`) |
+| `https://api.github.com/users/nonexistent_user_mahak_999999` | `GET` | `404 Not Found` | Confirmed standard error response when requesting a nonexistent GitHub username |
 
-A REST (Representational State Transfer) API is a standardized web interface that allows software applications to communicate over HTTP using predictable resource URLs and standard methods such as `GET`, `POST`, `PUT`, and `DELETE`. Each client request is stateless and receives a structured response—commonly formatted in JSON—containing the requested data along with an HTTP status code indicating the outcome. This makes it straightforward for scripts, browsers, and mobile apps to fetch and process live data from remote services.
-
----
-
-## 2. HTTP Status Codes Observed
-
-During API testing with `curl` and Python (`API/fetch_api.py`), two key HTTP status codes were observed:
-
-- **`200 OK`:** Returned by `https://api.github.com/users/MahakBisht2408` and `https://jsonplaceholder.typicode.com/posts`. It indicates that the HTTP `GET` request succeeded and the server returned the requested JSON payload in the response body.
-- **`404 Not Found`:** Returned when requesting a nonexistent resource (verified against `https://api.github.com/users/nonexistent_user_404_check_xyz`). It means the server is reachable and understood the request, but no resource exists at the specified endpoint URL.
-
----
-
-## 3. `jq` Filter Breakdown
-
-### Profile Field Extraction
+### `curl` Verification Commands
 ```bash
-cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'
-```
-- `{ ... }` — Constructs a new JSON object containing only the selected keys instead of printing the entire raw GitHub user payload.
-- `name:.name` — Maps the output key `"name"` to the `.name` field (`"Mahak Bisht"`) from the root JSON object.
-- `repos:.public_repos` — Renames `.public_repos` (`9`) to a concise `"repos"` key.
-- `followers:.followers` — Extracts `.followers` (`0`) under the `"followers"` key.
-- `joined:.created_at` — Renames the ISO-8601 account creation timestamp `.created_at` (`"2026-08-24T05:46:18Z"`) to `"joined"`.
+curl -s -o /dev/null -w "valid:%{http_code}\n" https://api.github.com/users/MahakBisht2408
+# valid:200
 
-### Array Length Check
+curl -s -o /dev/null -w "posts:%{http_code}\n" https://jsonplaceholder.typicode.com/posts
+# posts:200
+
+curl -s -o /dev/null -w "invalid:%{http_code}\n" https://api.github.com/users/nonexistent_user_mahak_999999
+# invalid:404
+```
+
+## Profile Field Extraction (`jq`)
+To extract concise summary fields from `API/github_profile.json`:
+
 ```bash
-cat API/sample_posts.json | jq length
+cat API/github_profile.json | jq '{name: .name, repos: .public_repos, followers: .followers, joined: .created_at}'
 ```
-- `length` — Counts the number of elements in the JSON array returned by JSONPlaceholder, printing `100`.
 
----
+**Verified `jq` Output:**
+```json
+{
+  "name": "Mahak Bisht",
+  "repos": 9,
+  "followers": 0,
+  "joined": "2026-08-24T05:46:18Z"
+}
+```
 
-## 4. Python Automation Script (`API/fetch_api.py`)
-
-`API/fetch_api.py` uses Python 3's standard library (`urllib.request` and `json`) to query both endpoints, validate HTTP `200` status codes, print a formatted console summary, and save the combined structured JSON to [`API/response.json`](response.json).
+## Automated Python Fetcher (`API/fetch_api.py`)
+`API/fetch_api.py` uses Python's standard `urllib.request` and `json` modules to query both endpoints, validate HTTP `200` responses, save formatted JSON files (`API/github_profile.json`, `API/sample_posts.json`, and combined `API/response.json`), and print a console summary.

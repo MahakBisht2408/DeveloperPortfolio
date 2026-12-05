@@ -24,7 +24,10 @@ from typing import Any
 GITHUB_USER = "MahakBisht2408"
 GITHUB_API_URL = f"https://api.github.com/users/{GITHUB_USER}"
 POSTS_API_URL = "https://jsonplaceholder.typicode.com/posts"
-OUTPUT_PATH = Path(__file__).resolve().parent / "response.json"
+API_DIR = Path(__file__).resolve().parent
+GITHUB_OUTPUT_PATH = API_DIR / "github_profile.json"
+POSTS_OUTPUT_PATH = API_DIR / "sample_posts.json"
+OUTPUT_PATH = API_DIR / "response.json"
 
 
 def fetch_json(url: str) -> tuple[int, Any]:
@@ -89,6 +92,10 @@ def main() -> int:
         },
     }
 
+    if gh_data is not None:
+        GITHUB_OUTPUT_PATH.write_text(json.dumps(gh_data, indent=2) + "\n", encoding="utf-8")
+    if posts_data is not None:
+        POSTS_OUTPUT_PATH.write_text(json.dumps(posts_data, indent=2) + "\n", encoding="utf-8")
     OUTPUT_PATH.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
 
     print("=" * 68)
