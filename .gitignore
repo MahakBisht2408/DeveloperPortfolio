@@ -1,0 +1,23 @@
+# Python cache & environment files
+__pycache__/
+pycache/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor & IDE files
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local backup archives
+*.tar.gz
