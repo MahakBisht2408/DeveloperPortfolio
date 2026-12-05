@@ -5,7 +5,7 @@
 - **GitHub Profile:** https://github.com/MahakBisht2408
 - **Capstone Repository:** https://github.com/MahakBisht2408/DeveloperPortfolio
 - **Live GitHub Pages Site:** https://mahakbisht2408.github.io/DeveloperPortfolio/
-- **LinkedIn Profile:** https://www.linkedin.com/in/mahak-bisht-842229398/
+- **LinkedIn Profile:** https://www.linkedin.com/in/mahak-bisht-842229398
 
 ---
 
@@ -69,6 +69,9 @@ cat API/github_profile.json | jq '{name: .name, repos: .public_repos, followers:
 - **ATS Resume:** [`Portfolio/Resume_Mahak_Bisht.pdf`](Portfolio/Resume_Mahak_Bisht.pdf) — one-page technical resume incorporating coursework, skills, projects (`DeveloperPortfolio`, `cse103-lab-LAB3`, `Web-dev-assignment-4`, `Web-dev-assignment-1`, `Web-Dev-Assignment-3`), and *BusBuddy* Figma prototype.
 - **Learning Roadmap:** [`Portfolio/Learning_Roadmap.md`](Portfolio/Learning_Roadmap.md) — structured 6-semester plan covering Semester 1 foundations, Semester 2 core CS, Semester 3+ specialization (Track A — Software / Full-Stack Development), and internships.
 - **Portfolio Site:** [`index.html`](index.html) published live on GitHub Pages at https://mahakbisht2408.github.io/DeveloperPortfolio/.
+- **Professional Developer Profiles (Question 4.1 Verified):**
+  - **GitHub Profile (`https://github.com/MahakBisht2408`):** 7/7 quality checklist verified (profile photo, university & bio, location `Gurugram,Haryana,India`, public profile README with About Me / Technical Skills / Featured Projects, and `cse103-lab-LAB3` linked).
+  - **LinkedIn Profile (`https://www.linkedin.com/in/mahak-bisht-842229398`):** Verified with profile photo, headline (`B.Tech CSE Student | Python | Linux | Git | Aspiring Developer | KR Mangalam University`), About summary, Education (`K.R. Mangalam University — Bachelor of Technology, Computer Science, Aug 2026 – Present`), Featured Project (`CSE103 Lab — LAB 3: Git Collaboration & API Automation`), and Skills (`Python, Linux, Git, GitHub, Shell Scripting, and Problem Solving`).
 
 ---
 
