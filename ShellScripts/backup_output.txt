@@ -1,0 +1,18 @@
+$ ./ShellScripts/backup.sh
+Usage: ./backup.sh <folder>
+
+$ ./ShellScripts/backup.sh /nonexistent/path
+Error: Source folder '/nonexistent/path' does not exist or is not a directory.
+
+$ ./ShellScripts/backup.sh /Users/mahakbisht/.gemini/antigravity/scratch/DeveloperPortfolio
+Backup created successfully!
+  Source  : /Users/mahakbisht/.gemini/antigravity/scratch/DeveloperPortfolio
+  Archive : /Users/mahakbisht/DeveloperPortfolio_Backups/backup_2026-12-05_15-43-46.tar.gz
+  Size    : 36K
+  Log     : /Users/mahakbisht/DeveloperPortfolio_Backups/backup.log
+
+$ cat ~/DeveloperPortfolio_Backups/backup.log
+[2026-12-05 15:43:28] FAILED: Source folder '/nonexistent/path' not found.
+[2026-12-05 15:43:28] SUCCESS: Created backup_2026-12-05_15-43-28.tar.gz (36K) from /Users/mahakbisht/.gemini/antigravity/scratch/DeveloperPortfolio
+[2026-12-05 15:43:46] FAILED: Source folder '/nonexistent/path' not found.
+[2026-12-05 15:43:46] SUCCESS: Created backup_2026-12-05_15-43-46.tar.gz (36K) from /Users/mahakbisht/.gemini/antigravity/scratch/DeveloperPortfolio
