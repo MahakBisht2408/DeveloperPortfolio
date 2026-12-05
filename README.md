@@ -1,123 +1,84 @@
-# Beginner Developer Ecosystem Portfolio (`DeveloperPortfolio`)
+# DeveloperPortfolio — CSE103 Capstone Project
 
-**Name:** Mahak Bisht  
-**Roll Number:** 2601010222  
-**University:** K.R. Mangalam University (School of Engineering and Technology)  
-**Course:** CS Fundamentals & Career Pathways Lab (CSE103)  
-**GitHub Profile:** [https://github.com/MahakBisht2408](https://github.com/MahakBisht2408)  
-**Repository:** [https://github.com/MahakBisht2408/DeveloperPortfolio](https://github.com/MahakBisht2408/DeveloperPortfolio)  
-**Live GitHub Pages Site:** [https://mahakbisht2408.github.io/DeveloperPortfolio](https://mahakbisht2408.github.io/DeveloperPortfolio)  
-**LinkedIn Profile:** [https://www.linkedin.com/in/mahak-bisht-842229398/](https://www.linkedin.com/in/mahak-bisht-842229398/)  
+**Beginner Developer Ecosystem Portfolio** built by **Mahak Bisht** (Roll No: `2601010222`), B.Tech Computer Science & Engineering (Batch 2026–2030), K.R. Mangalam University, Gurugram.
+
+- **GitHub Profile:** https://github.com/MahakBisht2408
+- **Capstone Repository:** https://github.com/MahakBisht2408/DeveloperPortfolio
+- **Live GitHub Pages Site:** https://mahakbisht2408.github.io/DeveloperPortfolio/
+- **LinkedIn Profile:** https://www.linkedin.com/in/mahak-bisht-842229398/
 
 ---
 
-## Project Structure
+## Repository Structure
 
 ```text
 DeveloperPortfolio/
-├── Linux/                      # Q1 (CO1): System profile, binary conversion & terminal outputs
-│   ├── system_profile.md
-│   └── commands_output.txt
-├── ShellScripts/               # Q2 (CO2): Executable Bash automation scripts & logs
-│   ├── sysinfo.sh
-│   ├── sysinfo_output.txt
-│   ├── backup.sh
-│   └── backup_output.txt
-├── API/                        # Q3 (CO3): REST API responses, Python client & jq summary
-│   ├── fetch_api.py
-│   ├── github_profile.json
-│   ├── sample_posts.json
-│   ├── response.json
-│   ├── api_output.txt
-│   └── api_summary.md
-├── Portfolio/                  # Q4 (CO4): Technical resume, roadmap, progress tracker & LinkedIn
-│   ├── resume.pdf
-│   ├── resume.md
-│   ├── learning_roadmap.md
-│   ├── PROGRESS.md
-│   └── linkedin_profile.png
-├── Screenshots/                # Supporting screenshots for all sections (CO1–CO4)
-│   ├── q1_linux_terminal.png
-│   ├── backup_demo.png
-│   ├── q2_shellscripts_terminal.png
-│   ├── q3_api_terminal.png
-│   ├── github_profile.png
-│   ├── github_repo.png
-│   ├── github_pages_live.png
-│   └── linkedin_profile.png
-├── index.html                  # Q4 (CO4) Part D: GitHub Pages Portfolio Website
-├── .gitignore
-└── README.md
+├── Linux/
+│   ├── system_profile.md        # Q1 (CO1): MacBook Air M4 specs & binary conversions
+│   └── commands_output.txt      # Q1 (CO1): Captured ls, ps, df, and vm_stat outputs
+├── ShellScripts/
+│   ├── sysinfo.sh               # Q2 (CO2): Cross-platform macOS/Linux system report script
+│   ├── sysinfo_output.txt       # Q2 (CO2): Saved execution output of sysinfo.sh
+│   └── backup.sh                # Q2 (CO2): Timestamped .tar.gz archive & backup.log script
+├── API/
+│   ├── github_profile.json      # Q3 (CO3): Live GitHub API JSON for MahakBisht2408
+│   ├── sample_posts.json        # Q3 (CO3): JSONPlaceholder posts dataset
+│   ├── fetch_api.py             # Q3 (CO3): Python REST API fetcher script
+│   └── api_summary.md           # Q3 (CO3): HTTP status code verification & jq analysis
+├── Portfolio/
+│   ├── Resume_Mahak_Bisht.pdf   # Q4 (CO4): One-page ATS-friendly technical resume
+│   └── Learning_Roadmap.md      # Q4 (CO4): 6-semester CS career & specialization roadmap
+├── Screenshots/
+│   ├── backup_demo.png          # Terminal proof of backup.sh usage & execution
+│   ├── github_profile.png       # GitHub profile with pinned repositories
+│   └── linkedin_profile.png     # LinkedIn profile verification screenshot
+├── index.html                   # Q4 (CO4): Live portfolio site hosted on GitHub Pages
+└── README.md                    # Complete project documentation
 ```
 
 ---
 
-## Course Outcome (CO1–CO4) Mapping & Deliverables
+## Section-by-Section Summary (Q1 – Q4)
 
-### Question 1 — Linux Commands & System Documentation (`Linux/`, CO1)
-- [`Linux/system_profile.md`](Linux/system_profile.md): Hardware & OS specification table captured on macOS (`Apple M4`, 10 cores, 16 GB RAM, 245.1 GB APFS SSD, `macOS 15.6 / Darwin 24.6.0`), plus step-by-step manual binary conversions (`75₁₀ → 1001011₂` and `110101₂ → 53₁₀`).
-- [`Linux/commands_output.txt`](Linux/commands_output.txt): Authentic terminal outputs for `uname -a`, `sw_vers`, `whoami`, `pwd`, `ls -la ~`, `ps aux | head -10`, `df -h`, `vm_stat`, `sysctl`, and `diskutil info /`.
+### Question 1: Linux Commands & System Documentation (`Linux/` — CO1)
+- Documented actual Apple MacBook Air (`Apple M4`, `10` CPU cores, `16 GB` RAM, `ARM64`, `245.1 GB` SSD, `macOS 15.6` / `Darwin 24.6.0`) specifications in [`Linux/system_profile.md`](Linux/system_profile.md).
+- Worked through binary conversions (`75₁₀ = 1001011₂` via repeated division by 2 and `110101₂ = 53₁₀` via positional weights) and why digital computers rely on binary voltage states.
+- Captured real outputs of `ls -la ~`, `ps aux | head -10`, `df -h`, and `vm_stat` in [`Linux/commands_output.txt`](Linux/commands_output.txt).
 
-### Question 2 — Shell Scripting & Automation (`ShellScripts/`, CO2)
-- [`ShellScripts/sysinfo.sh`](ShellScripts/sysinfo.sh): Executable Bash script printing student header, CPU model/cores, total/used RAM via `awk`, and top 3 CPU-consuming processes, with output saved to [`ShellScripts/sysinfo_output.txt`](ShellScripts/sysinfo_output.txt).
-- [`ShellScripts/backup.sh`](ShellScripts/backup.sh): Executable Bash script validating folder arguments, compressing the target directory into `~/DeveloperPortfolio_Backups/backup_YYYY-MM-DD_HH-MM-SS.tar.gz`, reporting archive size, and logging every run to `~/DeveloperPortfolio_Backups/backup.log`.
-
-### Question 3 — GitHub Repository & API Interaction (`API/`, CO3)
-- **Git & Repository Hygiene:** Public repository with `.gitignore` (covering `__pycache__/`, `pycache/`, `*.pyc`, `.env`, `.DS_Store`) and modular Conventional Commits (`chore:`, `feat:`, `test:`, `data:`, `docs:`).
-- [`API/github_profile.json`](API/github_profile.json) & [`API/sample_posts.json`](API/sample_posts.json): Live REST responses fetched via `curl` and parsed with `jq`.
-- [`API/fetch_api.py`](API/fetch_api.py): Zero-dependency Python 3 script using `urllib.request` and `json` to query both APIs, print a console summary, and write [`API/response.json`](API/response.json).
-- [`API/api_summary.md`](API/api_summary.md): Explanation of REST APIs, observed HTTP `200` and `404` status codes, and `jq` filter breakdown.
-
-### Question 4 — Developer Portfolio & Career Roadmap (`Portfolio/` & `index.html`, CO4)
-- [`Portfolio/resume.pdf`](Portfolio/resume.pdf): One-page technical resume PDF integrating `my_resume_v1.pdf` (`cse103-lab-LAB3`, `Web-dev-assignment-1/3/4`) alongside `DeveloperPortfolio`, GitHub, and LinkedIn links.
-- [`Portfolio/learning_roadmap.md`](Portfolio/learning_roadmap.md): Personalised 6-semester roadmap (Semesters 1–6, Track A: Software / Full-Stack Development, and the *Bus Buddy* Figma campus shuttle project).
-- [`Portfolio/PROGRESS.md`](Portfolio/PROGRESS.md): Coding platform tracker linking HackerRank (`h2601010222`), LeetCode (`mahakbisht2408`), and freeCodeCamp (`Responsive Web Design`).
-- [`index.html`](index.html): Responsive portfolio website deployed via GitHub Pages at [https://mahakbisht2408.github.io/DeveloperPortfolio](https://mahakbisht2408.github.io/DeveloperPortfolio).
-
----
-
-## How to Run the Scripts
+### Question 2: Shell Scripting & Automation (`ShellScripts/` — CO2)
+- [`ShellScripts/sysinfo.sh`](ShellScripts/sysinfo.sh): Cross-platform Bash script reporting student metadata, date, CPU model/cores, total & estimated used memory, and top 3 CPU-consuming processes, with live output stored in [`ShellScripts/sysinfo_output.txt`](ShellScripts/sysinfo_output.txt).
+- [`ShellScripts/backup.sh`](ShellScripts/backup.sh): Validates arguments (`Usage: ./backup.sh <folder>`), archives the target directory into `~/DeveloperPortfolio_Backups/backup_YYYY-MM-DD_HH-MM-SS.tar.gz`, prints archive size, and appends `SUCCESS` logs to `~/DeveloperPortfolio_Backups/backup.log`.
 
 ```bash
-# Make scripts executable (already set in Git)
 chmod +x ShellScripts/sysinfo.sh ShellScripts/backup.sh
-
-# Q2A: Generate System Information Report
-./ShellScripts/sysinfo.sh
-
-# Q2B: Create Timestamped Backup Archive
-./ShellScripts/backup.sh /Users/mahakbisht/.gemini/antigravity/scratch/DeveloperPortfolio
-
-# Q3: Fetch Live GitHub & JSONPlaceholder API Data
-python3 API/fetch_api.py
-
-# Q3: Inspect GitHub profile fields with jq
-cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'
+./ShellScripts/sysinfo.sh > ShellScripts/sysinfo_output.txt
+./ShellScripts/backup.sh /path/to/DeveloperPortfolio
 ```
+
+### Question 3: GitHub Repository & API Interaction (`API/` — CO3)
+- Configured `.gitignore` (`__pycache__/`, `*.pyc`, `.env`, `.DS_Store`) and maintained modular Conventional Commits (`feat:`, `docs:`, `chore:`) on `main`.
+- [`API/fetch_api.py`](API/fetch_api.py) fetches live JSON from `https://api.github.com/users/MahakBisht2408` and `https://jsonplaceholder.typicode.com/posts`, writing [`API/github_profile.json`](API/github_profile.json) and [`API/sample_posts.json`](API/sample_posts.json).
+- Verified HTTP status codes (`200 OK` on valid endpoints, `404 Not Found` on a nonexistent user) and `jq` extraction in [`API/api_summary.md`](API/api_summary.md):
+
+```bash
+python3 API/fetch_api.py
+cat API/github_profile.json | jq '{name: .name, repos: .public_repos, followers: .followers, joined: .created_at}'
+```
+
+### Question 4: Developer Portfolio, Career Roadmap & GitHub Pages (`Portfolio/`, `index.html` — CO4)
+- **ATS Resume:** [`Portfolio/Resume_Mahak_Bisht.pdf`](Portfolio/Resume_Mahak_Bisht.pdf) — one-page technical resume incorporating coursework, skills, projects (`DeveloperPortfolio`, `cse103-lab-LAB3`, `Web-dev-assignment-4`, `Web-dev-assignment-1`, `Web-Dev-Assignment-3`), and *BusBuddy* Figma prototype.
+- **Learning Roadmap:** [`Portfolio/Learning_Roadmap.md`](Portfolio/Learning_Roadmap.md) — structured 6-semester plan covering Semester 1 foundations, Semester 2 core CS, Semester 3+ specialization (Track A — Software / Full-Stack Development), and internships.
+- **Portfolio Site:** [`index.html`](index.html) published live on GitHub Pages at https://mahakbisht2408.github.io/DeveloperPortfolio/.
 
 ---
 
 ## Verification Screenshots
 
-### Q1 — Linux / macOS System Diagnostics
-![Q1 Linux Terminal Output](Screenshots/q1_linux_terminal.png)
+### Backup Automation Terminal Proof (`backup.sh`)
+![Backup Automation Demo](Screenshots/backup_demo.png)
 
-### Q2 — Shell Script Backup Demo (`backup.sh`)
-![Q2 Backup Script Demo](Screenshots/backup_demo.png)
+### GitHub Profile
+![GitHub Profile](Screenshots/github_profile.png)
 
-### Q2 — Combined Shell Scripts Execution (`sysinfo.sh` & `backup.sh`)
-![Q2 Shell Scripts Terminal Output](Screenshots/q2_shellscripts_terminal.png)
-
-### Q3 — REST API (`curl`, `jq`, `fetch_api.py`) & Git Commit History
-![Q3 API Terminal Output](Screenshots/q3_api_terminal.png)
-
-### Q4 — GitHub Profile (with Pinned `DeveloperPortfolio`)
-![GitHub Profile Screenshot](Screenshots/github_profile.png)
-
-### Q4 — LinkedIn Profile
-![LinkedIn Profile Screenshot](Screenshots/linkedin_profile.png)
-
-### Q4 — Live GitHub Repository & GitHub Pages Site
-![GitHub Repository Screenshot](Screenshots/github_repo.png)
-
-![GitHub Pages Live Portfolio](Screenshots/github_pages_live.png)
+### LinkedIn Profile
+![LinkedIn Profile](Screenshots/linkedin_profile.png)
