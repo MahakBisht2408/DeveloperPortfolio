@@ -1,0 +1,40 @@
+$ curl -s -o /dev/null -w '%{http_code}
+' https://api.github.com/users/MahakBisht2408
+200
+
+$ curl -s -o /dev/null -w '%{http_code}
+' https://api.github.com/users/nonexistent_user_404_check_xyz
+404
+
+$ cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'
+{
+  "name": "Mahak Bisht",
+  "repos": 9,
+  "followers": 0,
+  "joined": "2026-08-24T05:46:18Z"
+}
+
+$ cat API/sample_posts.json | jq length
+100
+
+$ python3 API/fetch_api.py
+====================================================================
+REST API SUMMARY | DeveloperPortfolio (Q3 - CO3)
+====================================================================
+GitHub Endpoint   : https://api.github.com/users/MahakBisht2408 [HTTP 200]
+  Name            : Mahak Bisht
+  Username        : MahakBisht2408
+  Public Repos    : 9
+  Followers       : 0
+  Account Joined  : 2026-08-24T05:46:18Z
+  Profile URL     : https://github.com/MahakBisht2408
+--------------------------------------------------------------------
+Posts Endpoint    : https://jsonplaceholder.typicode.com/posts [HTTP 200]
+  Total Posts     : 100
+  First 3 Titles  :
+    - [1] sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+    - [2] qui est esse
+    - [3] ea molestias quasi exercitationem repellat qui ipsa sit aut
+--------------------------------------------------------------------
+Saved formatted JSON response to: /Users/mahakbisht/.gemini/antigravity/scratch/DeveloperPortfolio/API/response.json
+====================================================================

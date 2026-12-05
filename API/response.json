@@ -1,0 +1,45 @@
+{
+  "fetched_at_utc": "2026-12-05T10:14:20.829858+00:00",
+  "student": {
+    "name": "Mahak Bisht",
+    "roll_number": "2601010222",
+    "university": "K.R. Mangalam University"
+  },
+  "github_api": {
+    "endpoint": "https://api.github.com/users/MahakBisht2408",
+    "http_status": 200,
+    "profile": {
+      "name": "Mahak Bisht",
+      "login": "MahakBisht2408",
+      "bio": "B.Tech CSE Student | K.R. Mangalam University | Python | Linux | Git",
+      "location": "Gurugram,Haryana,India",
+      "public_repos": 9,
+      "followers": 0,
+      "following": 0,
+      "created_at": "2026-08-24T05:46:18Z",
+      "html_url": "https://github.com/MahakBisht2408"
+    }
+  },
+  "jsonplaceholder_api": {
+    "endpoint": "https://jsonplaceholder.typicode.com/posts",
+    "http_status": 200,
+    "total_posts": 100,
+    "sample_posts": [
+      {
+        "id": 1,
+        "userId": 1,
+        "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit"
+      },
+      {
+        "id": 2,
+        "userId": 1,
+        "title": "qui est esse"
+      },
+      {
+        "id": 3,
+        "userId": 1,
+        "title": "ea molestias quasi exercitationem repellat qui ipsa sit aut"
+      }
+    ]
+  }
+}
